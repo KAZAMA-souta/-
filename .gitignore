@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+test-results/
+*.log
+
+ZERO-PROTOCOL.html
+.desktop-build/

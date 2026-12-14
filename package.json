@@ -1,0 +1,24 @@
+{
+  "name": "zero-protocol",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview",
+    "test": "node tests/smoke.mjs",
+    "offline": "node scripts/offline.mjs",
+    "models": "node scripts/models.mjs",
+    "release-test": "node tests/release.mjs"
+  },
+  "dependencies": {
+    "@types/three": "^0.180.0",
+    "cannon-es": "^0.20.0",
+    "playwright": "^1.56.1",
+    "prettier": "^3.10.3",
+    "three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}

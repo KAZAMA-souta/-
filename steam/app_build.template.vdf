@@ -1,0 +1,20 @@
+"AppBuild"
+{
+    "AppID"      "__APPID__"
+    "Desc"       "ZERO PROTOCOL 0.2.0 Windows x64"
+    "ContentRoot" "../content/"
+    "BuildOutput" "../output/"
+    "Preview" "__PREVIEW__"
+    "Depots"
+    {
+        "__DEPOTID__"
+        {
+            "FileMapping"
+            {
+                "LocalPath" "*"
+                "DepotPath" "."
+                "recursive" "1"
+            }
+        }
+    }
+}
